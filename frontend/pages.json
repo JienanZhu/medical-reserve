@@ -1,0 +1,92 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/Login",
+      "style": { "navigationBarTitleText": "登录" }
+    },
+    {
+      "path": "pages/tabbar/HomePage",
+      "style": { "navigationBarTitleText": "首页" }
+    },
+    {
+      "path": "pages/tabbar/HospitalInfor",
+      "style": { "navigationBarTitleText": "医院介绍" }
+    },
+    {
+      "path": "pages/tabbar/Me",
+      "style": { "navigationBarTitleText": "个人中心" }
+    },
+    {
+      "path": "pages/patient/PatientList",
+      "style": { "navigationBarTitleText": "就诊人管理" }
+    },
+    {
+      "path": "pages/patient/PatientEdit",
+      "style": { "navigationBarTitleText": "编辑就诊人" }
+    },
+    {
+      "path": "pages/his/Departments",
+      "style": { "navigationBarTitleText": "科室选择" }
+    },
+    {
+      "path": "pages/his/DoctorList",
+      "style": { "navigationBarTitleText": "医生列表" }
+    },
+    {
+      "path": "pages/his/Schedule",
+      "style": { "navigationBarTitleText": "预约挂号" }
+    },
+    {
+      "path": "pages/outpatient/OutpatientPayment",
+      "style": { "navigationBarTitleText": "门诊缴费" }
+    },
+    {
+      "path": "pages/record/RecordList",
+      "style": { "navigationBarTitleText": "预约记录" }
+    },
+    {
+      "path": "pages/pre/PrescriptionList",
+      "style": { "navigationBarTitleText": "电子处方" }
+    },
+    {
+      "path": "pages/pre/PrescriptionDetail",
+      "style": { "navigationBarTitleText": "处方详情" }
+    },
+    {
+      "path": "pages/report/InspectionList",
+      "style": { "navigationBarTitleText": "检查检验" }
+    },
+    {
+      "path": "pages/consultation/DoctorSelect",
+      "style": { "navigationBarTitleText": "在线问诊" }
+    },
+    {
+      "path": "pages/consultation/ChatRoom",
+      "style": { "navigationBarTitleText": "在线咨询" }
+    },
+    {
+      "path": "pages/doctor/ScheduleManage",
+      "style": { "navigationBarTitleText": "排班管理" }
+    }
+  ],
+  "tabBar": {
+    "color": "#8a8a8a",
+    "selectedColor": "#1890ff",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/tabbar/HomePage",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/tabbar/HospitalInfor",
+        "text": "医院"
+      },
+      {
+        "pagePath": "pages/tabbar/Me",
+        "text": "我的"
+      }
+    ]
+  }
+}

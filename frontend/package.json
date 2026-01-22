@@ -1,0 +1,19 @@
+{
+  "name": "medical-frontend",
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "build:h5": "cross-env UNI_PLATFORM=h5 UNI_INPUT_DIR=. UNI_OUTPUT_DIR=dist/build/h5 vite build"
+  },
+  "dependencies": {
+    "vue": "^3.4.21",
+    "@dcloudio/uni-app": "3.0.0-4080720251210001",
+    "@dcloudio/uni-components": "3.0.0-4080720251210001",
+    "@dcloudio/uni-h5": "3.0.0-4080720251210001"
+  },
+  "devDependencies": {
+    "@dcloudio/vite-plugin-uni": "3.0.0-4080720251210001",
+    "cross-env": "^7.0.3",
+    "vite": "^5.0.12"
+  }
+}

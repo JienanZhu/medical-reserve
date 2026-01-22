@@ -1,0 +1,85 @@
+<template>
+  <view class="page">
+    <view class="card section">
+      <text class="title">门诊缴费</text>
+      <text class="text-muted">支持微信支付 / 医保支付</text>
+    </view>
+
+    <view class="card section">
+      <view class="bill">
+        <text>订单号：OP20260122001</text>
+        <text class="amount">￥120.00</text>
+      </view>
+      <view class="options">
+        <view class="option" :class="payChannel === 'wechat' ? 'active' : ''" @click="payChannel = 'wechat'">微信支付</view>
+        <view class="option" :class="payChannel === 'insurance' ? 'active' : ''" @click="payChannel = 'insurance'">医保支付</view>
+      </view>
+    </view>
+
+    <button class="btn-primary" :disabled="loading" @click="submit">
+      {{ loading ? '支付中...' : '立即支付' }}
+    </button>
+  </view>
+</template>
+
+<script>
+export default {
+  data() {
+    return {
+      payChannel: 'wechat',
+      loading: false
+    }
+  },
+  methods: {
+    submit() {
+      this.loading = true
+      setTimeout(() => {
+        this.loading = false
+        uni.showToast({ title: '支付成功', icon: 'success' })
+      }, 1000)
+    }
+  }
+}
+</script>
+
+<style scoped>
+.page {
+  padding: 16px;
+}
+.section {
+  padding: 16px;
+  margin-bottom: 16px;
+}
+.title {
+  font-size: 18px;
+  font-weight: 600;
+}
+.bill {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.amount {
+  font-size: 18px;
+  color: #D4380D;
+}
+.options {
+  display: flex;
+  gap: 12px;
+}
+.option {
+  flex: 1;
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+  background: #F7FBFF;
+}
+.option.active {
+  border: 1px solid #2F7EF7;
+  color: #2F7EF7;
+}
+button[disabled] {
+  opacity: 0.6;
+}
+</style>

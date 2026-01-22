@@ -1,0 +1,9 @@
+﻿UPDATE doctor SET name="王晨", title="主任医师", specialty="高血压、糖尿病管理" WHERE id=11;
+UPDATE doctor SET name="李蓉", title="副主任医师", specialty="心血管疾病、胸痛" WHERE id=12;
+UPDATE doctor SET name="周航", title="主治医师", specialty="消化系统疾病" WHERE id=13;
+UPDATE doctor SET name="赵磊", title="主任医师", specialty="普外、疝气及甲状腺" WHERE id=21;
+UPDATE doctor SET name="陈锋", title="副主任医师", specialty="创伤及微创手术" WHERE id=22;
+UPDATE doctor SET name="孙宁", title="主治医师", specialty="胆囊结石、阑尾炎" WHERE id=23;
+UPDATE doctor SET name="刘彤", title="主任医师", specialty="儿童呼吸道感染、哮喘" WHERE id=31;
+UPDATE doctor SET name="何静", title="副主任医师", specialty="儿童消化及营养" WHERE id=32;
+UPDATE doctor SET name="张弛", title="主治医师", specialty="儿童发热、过敏" WHERE id=33;

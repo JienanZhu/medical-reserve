@@ -1,0 +1,12 @@
+{
+  "name": "medical-reserve",
+  "appid": "medical-reserve",
+  "description": "智慧医疗预约管理系统前端",
+  "versionName": "0.0.1",
+  "versionCode": "1",
+  "h5": {
+    "devServer": {
+      "port": 5173
+    }
+  }
+}

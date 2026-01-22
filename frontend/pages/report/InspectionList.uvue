@@ -1,0 +1,49 @@
+<template>
+  <view class="page">
+    <view class="card list">
+      <view class="row" v-for="(item, index) in reports" :key="item.id" :class="index % 2 === 1 ? 'alt' : ''">
+        <view>
+          <text class="name">{{ item.type }}</text>
+          <text class="text-muted">{{ item.date }} · {{ item.summary }}</text>
+        </view>
+        <text class="badge-success">已出报告</text>
+      </view>
+    </view>
+  </view>
+</template>
+
+<script>
+export default {
+  data() {
+    return {
+      reports: [
+        { id: 1, type: '血常规', date: '01-20', summary: '指标正常' },
+        { id: 2, type: 'CT检查', date: '01-18', summary: '需复查' }
+      ]
+    }
+  }
+}
+</script>
+
+<style scoped>
+.page {
+  padding: 16px;
+}
+.list {
+  padding: 0;
+}
+.row {
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.row.alt {
+  background: #F8F9FA;
+}
+.name {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+}
+</style>

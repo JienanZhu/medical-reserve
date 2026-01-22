@@ -1,0 +1,73 @@
+<template>
+  <view class="page">
+    <view class="card section">
+      <text class="title">预约挂号</text>
+      <text class="text-muted">请选择就诊日期与时间段</text>
+    </view>
+
+    <view class="card section">
+      <view class="slot" v-for="slot in slots" :key="slot.id" :class="slot.id === selected ? 'active' : ''" @click="selected = slot.id">
+        <view>
+          <text class="name">{{ slot.date }} {{ slot.time }}</text>
+          <text class="text-muted">剩余号源：{{ slot.remaining }}</text>
+        </view>
+        <text class="badge-success" v-if="slot.remaining > 0">可预约</text>
+        <text class="badge-warning" v-else>已约满</text>
+      </view>
+    </view>
+
+    <button class="btn-primary" :disabled="!selected" @click="submit">确认挂号</button>
+  </view>
+</template>
+
+<script>
+export default {
+  data() {
+    return {
+      selected: null,
+      slots: [
+        { id: 1, date: '01-22', time: '上午 09:00-10:00', remaining: 8 },
+        { id: 2, date: '01-22', time: '下午 14:00-15:00', remaining: 0 }
+      ]
+    }
+  },
+  methods: {
+    submit() {
+      uni.showToast({ title: '挂号成功', icon: 'success' })
+    }
+  }
+}
+</script>
+
+<style scoped>
+.page {
+  padding: 16px;
+}
+.section {
+  padding: 16px;
+  margin-bottom: 16px;
+}
+.title {
+  font-size: 18px;
+  font-weight: 600;
+}
+.slot {
+  padding: 12px;
+  border-radius: 8px;
+  background: #F7FBFF;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.slot.active {
+  border: 1px solid #2F7EF7;
+}
+.name {
+  font-size: 14px;
+  font-weight: 600;
+}
+button[disabled] {
+  opacity: 0.6;
+}
+</style>

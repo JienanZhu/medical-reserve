@@ -1,0 +1,49 @@
+<template>
+  <view class="page">
+    <view class="card list">
+      <view class="row" v-for="(record, index) in records" :key="record.id" :class="index % 2 === 1 ? 'alt' : ''">
+        <view>
+          <text class="name">{{ record.department }} · {{ record.doctor }}</text>
+          <text class="text-muted">{{ record.date }} {{ record.time }}</text>
+        </view>
+        <text :class="record.status === '已完成' ? 'badge-success' : 'badge-warning'">{{ record.status }}</text>
+      </view>
+    </view>
+  </view>
+</template>
+
+<script>
+export default {
+  data() {
+    return {
+      records: [
+        { id: 1, department: '心内科', doctor: '王医生', date: '01-20', time: '上午', status: '已完成' },
+        { id: 2, department: '骨科', doctor: '李医生', date: '01-22', time: '下午', status: '待就诊' }
+      ]
+    }
+  }
+}
+</script>
+
+<style scoped>
+.page {
+  padding: 16px;
+}
+.list {
+  padding: 0;
+}
+.row {
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.row.alt {
+  background: #F8F9FA;
+}
+.name {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+}
+</style>
